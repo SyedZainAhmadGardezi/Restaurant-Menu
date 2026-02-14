@@ -1,0 +1,27 @@
+<resources>
+
+    <string name="desc">Fasty Bites</string>
+    <string name="OT">Order Type</string>
+    <string name="EN">Enter name</string>
+    <string name="EDA">Enter delivery address</string>
+    <string name="ET">Estimated time: 30 minutes</string>
+    <string name="mg">Margherita</string>
+    <string name="pizza">pizza</string>
+    <string name="pizzaprice">$12.99</string>
+    <string name="IA">I agree</string>
+    <string name="burger">Classic Burger</string>
+    <string name="burgerprice">$8.99</string>
+    <string name="fries">Crispy Fries</string>
+    <string name="friesprice">$4.99</string>
+    <string name="sandwich">Club Sandwich</string>
+    <string name="sandwichprice">$7.99</string>
+    <string name="pm">Payment Method</string>
+    <string name="cash">Cash</string>
+    <string name="card">Card</string>
+    <string name="ordersummary">Order Summary</string>
+    <string name="app_name">Fasty Bites</string>
+    <string name="title_main">Main Menu</string>
+    <string name="title_order_summary">Order Summary</string>
+
+
+</resources>
